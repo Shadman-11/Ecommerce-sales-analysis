@@ -29,16 +29,12 @@ ecommerce-sales-analysis/
 ├── README.md
 │
 ├── Raw_Data/
-│   └── Original_Dataset.xlsx
+│   └── RAW data of ecommerce-sales-v1.0.1-analysis.xlsx
 │
 ├── Final_Workbook/
 │   └── ecommerce-sales-dashboard-final.xlsx
 │
-├── Documentation/
-│   └── Project_Documentation.pdf
-│
-└── Screenshots/
-    └── Dashboard.png
+├── Documentation
 ```
 
 ## Analysis Performed
